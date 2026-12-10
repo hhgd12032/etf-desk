@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "FinMind 新聞(30天)＋成交熱度",
   "window_days": 30,
   "sentiment_note": "正/負為新聞標題關鍵字粗估，僅供參考，不影響排名",
@@ -8,50 +8,50 @@
       "code": "2330",
       "name": "台積電",
       "score": 100,
-      "news": 72,
-      "pos": 24,
-      "neg": 1,
+      "news": 116,
+      "pos": 41,
+      "neg": 2,
       "headlines": [
         {
-          "title": "2330 台積電 - 台股迎跌深後布局契機郭修誠：掌握 AI、高息雙主軸- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188183021",
-          "source": "CMoney",
-          "date": "11-09",
+          "title": "台積電（2330）股息直接跳9元！明年4月發錢、還要投資OpenAI - udn",
+          "url": "https://udn.com/news/story/12806/9870791",
+          "source": "udn",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/2330/f00025",
-          "source": "CMoney",
-          "date": "11-09",
+          "title": "台積電（2330）股息直接跳9元！明年4月發錢、還要投資OpenAI - UDN",
+          "url": "https://udn.com/news/story/12806/9870791",
+          "source": "UDN",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "2330 台積電 - 台指期夜盤漲逾千點！美股收高1104點輝達逆勢跌4.27% - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188182202",
+          "title": "2330 台積電 - 打入特斯拉？分析師報導說的聽聽就好！今年全年拼18-20元？ - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188318711",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "2330 台積電 - 怪博士（誠懇哥）艦長日誌｜11/10（二） - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188182162",
+          "title": "2330 台積電 - 🛡️ 每日避險工具快照· - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188318471",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "【即時新聞】台積電今日盤中強勢上漲155元觸及2290元帶動台股反彈 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-2ac0e2c1-dc8b-11f1-8b72-b9a86e01fcf0",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "pos"
+          "title": "個股：台積電(2330)董事會決議，115年第3季擬每股配息9元 - 富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2442881002&PU=1002",
+          "source": "富聯網",
+          "date": "11-10",
+          "tone": "neu"
         },
         {
-          "title": "2330 台積電 - 📣1110台股觀盤重點- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188181638",
+          "title": "2330 台積電 - 😇外資台期指空單不會認輸，金管會私下喝咖啡，反彈5298了 - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188318288",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         }
       ]
@@ -59,155 +59,103 @@
     {
       "code": "2308",
       "name": "台達電",
-      "score": 56,
-      "news": 59,
-      "pos": 36,
-      "neg": 0,
+      "score": 45,
+      "news": 71,
+      "pos": 52,
+      "neg": 2,
       "headlines": [
         {
-          "title": "個股：台達電10月營收創高，參與兩大聯合國環境會議聚焦電氣化與生物多樣性 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2442018002&PU=0010",
-          "source": "富聯網",
-          "date": "11-09",
+          "title": "【即時新聞】台達電10月營收746.66億創新高，外資高盛喊最高目標價4120元！ - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-c0657bca-dd54-11f1-9b5e-d64346cd4c2a",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "台達電連19年參與COP31！微電網助攻AI用電 珊瑚復育創全球首例 - 壹蘋新聞網",
-          "url": "https://news.nextapple.com/finance/20261110/3610725F61198F43756F05FA2D6C046B",
-          "source": "壹蘋新聞網",
-          "date": "11-09",
+          "title": "台達電展望外資按讚目標價高盛估4,120元最高| 個股情報| 股市 - UDN",
+          "url": "https://udn.com/news/story/7252/9870161",
+          "source": "UDN",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "個股：台達電(2308)受邀參加元大證券法人說明會之日期更新為12/7 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2441727002&PU=0010",
-          "source": "富聯網",
-          "date": "11-09",
+          "title": "台達電展望外資按讚 目標價高盛估4,120元最高 - UDN",
+          "url": "https://udn.com/news/story/7252/9870161",
+          "source": "UDN",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "熱門股》千元保衛戰 台達電跌深強彈 - 自由時報",
-          "url": "https://stock.ltn.com.tw/article/xr6wtqd3fquv",
-          "source": "自由時報",
-          "date": "11-09",
+          "title": "台達電展望 外資按讚 目標價高盛估 4,120 元最高 - 經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9870161?from=edn_related_storybottom",
+          "source": "經濟日報",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "熱門股》千元保衛戰 台達電跌深強彈 - 自由財經",
-          "url": "https://ec.ltn.com.tw/article/paper/1777889",
-          "source": "自由財經",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "〈台股盤前要聞〉10月進出口創單月新高連36紅、台達電及國巨10月營收同寫新猷 - 鉅亨網",
-          "url": "https://news.cnyes.com/news/id/6654744",
-          "source": "鉅亨網",
-          "date": "11-09",
+          "title": "【即時新聞】今日最新！台達電10月營收飆破746億元創歷史新高，財報亮眼法人紛紛調升股價預期 - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-b3008f38-dd20-11f1-a1b0-c16479186e8c",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
           "tone": "pos"
-        }
-      ]
-    },
-    {
-      "code": "0050",
-      "name": "元大台灣50",
-      "score": 38,
-      "news": 39,
-      "pos": 9,
-      "neg": 6,
-      "headlines": [
-        {
-          "title": "0050跌破90元撿便宜！他89.5元進場憂「會被套嗎？」 網：低於100隨便買 - FTNN 新聞網",
-          "url": "https://www.ftnn.com.tw/news/594232",
-          "source": "FTNN 新聞網",
-          "date": "11-09",
-          "tone": "neu"
         },
         {
-          "title": "0050跌破90元撿便宜！他89.5元進場憂「會被套嗎？」 網：低於100隨便買 - Yahoo股市",
-          "url": "https://tw.stock.yahoo.com/news/0050%E8%B7%8C%E7%A0%B490%E5%85%83%E6%92%BF%E4%BE%BF%E5%AE%9C-%E4%BB%9689-5%E5%85%83%E9%80%B2%E5%A0%B4%E6%86%82-%E6%9C%83%E8%A2%AB%E5%A5%97%E5%97%8E-%E7%B6%B2-223500079.html",
-          "source": "Yahoo股市",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "不存0056！工程師40歲提早退休，砍光高股息只留「0050＋定存」：1000萬靠這招永遠花不完 - 今周刊",
-          "url": "https://www.businesstoday.com.tw/article/category/183013/post/202611090039/",
-          "source": "今周刊",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "0050 元大台灣50 - 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188146851",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "0050 元大台灣50 - 【即時新聞】0050單周暴增13萬股民！資金瘋搶權值股，散戶現在還能追嗎？ - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188208652",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "台股反攻外資還在倒貨前十大買賣超揭曉台積電、0050遭提款| 財經 - Newtalk新聞",
-          "url": "https://newtalk.tw/news/view/2026-11-09/1070177",
-          "source": "Newtalk新聞",
-          "date": "11-09",
-          "tone": "neg"
+          "title": "台達電10月營收創新高 外資預估第4季季增逾10%、毛利率將逐季上揚 - UDN",
+          "url": "https://udn.com/news/story/7252/9870298",
+          "source": "UDN",
+          "date": "11-10",
+          "tone": "pos"
         }
       ]
     },
     {
       "code": "2454",
       "name": "聯發科",
-      "score": 37,
-      "news": 22,
-      "pos": 5,
+      "score": 35,
+      "news": 35,
+      "pos": 7,
       "neg": 0,
       "headlines": [
         {
-          "title": "2454 聯發科 - 專利審查越慢越好？智慧局長揭英特爾等大廠專利申請延緩5年「內幕」 - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188308139",
+          "title": "2454 聯發科 - Google AI 算力基礎架構未來路線圖- 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188318721",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "聯發科 10 月營收年增 5.8% 達 550.25 億元，前 10 個月營收年增 5.35% - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188296813",
-          "source": "CMoney",
-          "date": "11-09",
+          "title": "營收：聯發科(2454)10月營收550億2565萬元，月增率-0.67%，年增率5.77% - 富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2442912002&PU=1002",
+          "source": "富聯網",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "2454 聯發科 - 週二開高或是漲停先走一趟- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188180406",
-          "source": "CMoney",
-          "date": "11-09",
+          "title": "Google TPU再出招！聯發科、創意誰更賺？官股看這檔明年EPS最高225元 - 上市櫃 - 旺得富理財網",
+          "url": "https://wantrich.chinatimes.com/news/20261111900005-420101",
+          "source": "旺得富理財網",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "AI晶片大爆發！世芯營收狂飆515％首破百億、聯發科Q4拚季增32％ 10億美元大單成新引擎 - FTNN 新聞網",
+          "url": "https://www.ftnn.com.tw/news/594672",
+          "source": "FTNN 新聞網",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "聯發科、創意 認購熱 | 權證特區 | 證券 - 經濟日報",
-          "url": "https://money.udn.com/money/story/5739/9867602",
-          "source": "經濟日報",
-          "date": "11-09",
+          "title": "聯發科公布10月營收與Q4展望｜新聞事件整理與重點摘要 - Yahoo新聞",
+          "url": "https://tw.news.yahoo.com/news-story/c10b0bd0-5125-4a92-b573-7c33f9409abf",
+          "source": "Yahoo新聞",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "台股收在41661點漲近2千點台積漲百元聯發科漲停- 財經新聞 - PChome Online新聞",
-          "url": "https://news.pchome.com.tw/finance/m00361/20261109/index-79421865060160361003.html",
-          "source": "PChome Online新聞",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "台股收在41661點漲近2千點台積漲百元聯發科漲停- 財經新聞 - PChome Online 新聞",
-          "url": "https://news.pchome.com.tw/finance/m00361/20261109/index-79421865060160361003.html",
-          "source": "PChome Online 新聞",
-          "date": "11-09",
+          "title": "不只有台積電、聯發科！杜金龍新歡曝光「這檔ABF載板」千元買進、跌到720元還嘗試加碼- 上市櫃 - 旺得富理財網",
+          "url": "https://wantrich.chinatimes.com/news/20261111900006-420101",
+          "source": "旺得富理財網",
+          "date": "11-10",
           "tone": "pos"
         }
       ]
@@ -215,155 +163,155 @@
     {
       "code": "1303",
       "name": "南亞",
-      "score": 31,
-      "news": 24,
-      "pos": 21,
+      "score": 28,
+      "news": 30,
+      "pos": 26,
       "neg": 0,
       "headlines": [
         {
-          "title": "熱門股》軋外資空單 南亞直奔漲停 - 自由時報",
-          "url": "https://stock.ltn.com.tw/article/hap25e83ujzp",
-          "source": "自由時報",
-          "date": "11-09",
+          "title": "《台北股市》投信10日買超股：南亞、台積電、凱基金 - 富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6357072001&PU=0033",
+          "source": "富聯網",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "熱門股》軋外資空單 南亞直奔漲停 - 自由財經",
-          "url": "https://ec.ltn.com.tw/article/paper/1777888",
-          "source": "自由財經",
-          "date": "11-09",
+          "title": "【即時新聞】最新！南亞受惠電子材料滿載，10月營收占比衝上61.5% - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-f64f54e1-dd52-11f1-9218-6f7e70f2925a",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "熱門股－南亞 止跌反彈亮燈漲停 - 中時新聞網",
-          "url": "https://www.chinatimes.com/newspapers/20261110000358-260206",
-          "source": "中時新聞網",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "啖AI商機 南亞、南電權證熱 - 中時新聞網",
-          "url": "https://www.chinatimes.com/newspapers/20261110000387-260206",
-          "source": "中時新聞網",
-          "date": "11-09",
+          "title": "南亞 選價內外10% - 經濟日報",
+          "url": "https://money.udn.com/money/story/5739/9870561",
+          "source": "經濟日報",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "南亞止跌反彈亮燈漲停- 日報 - 工商時報",
-          "url": "https://www.ctee.com.tw/news/20261110700246-439901",
-          "source": "工商時報",
-          "date": "11-09",
+          "title": "【即時新聞】南亞今日強勢亮燈漲停，最新10月營收創55個月新高！ - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-8326f80d-dd20-11f1-b317-0b5afd978d49",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "啖AI商機南亞、南電權證熱- 日報 - 工商時報",
-          "url": "https://www.ctee.com.tw/news/20261110700275-439901",
-          "source": "工商時報",
-          "date": "11-09",
+          "title": "南亞(1303) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/1303/f00025",
+          "source": "CMoney",
+          "date": "11-10",
           "tone": "neu"
+        },
+        {
+          "title": "玻纖布漲勢重燃！「這2檔」遭國家隊降溫調節近1.1萬張 南亞連2日飆漲停被抽回8.43億元 - FTNN 新聞網",
+          "url": "https://www.ftnn.com.tw/news/594634",
+          "source": "FTNN 新聞網",
+          "date": "11-10",
+          "tone": "pos"
+        }
+      ]
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "score": 27,
+      "news": 42,
+      "pos": 11,
+      "neg": 4,
+      "headlines": [
+        {
+          "title": "0050、台積電 穩居定期定額最愛 - 中時新聞網",
+          "url": "https://www.chinatimes.com/newspapers/20261111000381-260206",
+          "source": "中時新聞網",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "穩坐定期定額冠軍 0050逾130萬戶 - 中時新聞網",
+          "url": "https://www.chinatimes.com/newspapers/20261111000561-260121",
+          "source": "中時新聞網",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "0050、台積電穩居定期定額最愛- 日報 - 工商時報",
+          "url": "https://www.ctee.com.tw/news/20261111700232-439901",
+          "source": "工商時報",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "0050、0056定期定額人數雙創高！「第四法人」逆勢加碼 - 壹蘋新聞網",
+          "url": "https://news.nextapple.com/finance/20261110/53EF5A299033D6ED0A945692A8996DF9",
+          "source": "壹蘋新聞網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "0050定期定額突破130萬戶！高股息ETF人氣洗牌 台股連2日強彈 - 聚財網",
+          "url": "https://news.wearn.com/c2143133.html",
+          "source": "聚財網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "0050定期定額突破130萬戶！高股息ETF人氣洗牌 台股連2日強彈 - 聚財網",
+          "url": "https://news.wearn.com/c2143133.html",
+          "source": "聚財網",
+          "date": "11-10",
+          "tone": "pos"
         }
       ]
     },
     {
       "code": "3661",
       "name": "世芯-KY",
-      "score": 24,
-      "news": 19,
-      "pos": 6,
+      "score": 19,
+      "news": 20,
+      "pos": 9,
       "neg": 0,
       "headlines": [
         {
-          "title": "【即時新聞】最新！世芯-KY新增CSP客戶，Q4營收年增估達536%，EPS上看43.17元 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-aea4d083-dc8d-11f1-b8de-b0debbaa85fc",
+          "title": "【即時新聞】世芯-KY今日宣布10月營收首度突破百億元大關年增逾5倍！ - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-d96d4bbd-dd57-11f1-b06d-f801fe051c92",
           "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "【即時新聞】今日最新世芯-KY法說會外資觀點，花旗降目標價至6000元大摩維持5888元 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-805c7aad-dc8d-11f1-945b-fe4abb90d0d3",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "3661 世芯-KY - 巴逆逆大將軍斬正二多蛙於手指下- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188167414",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "3661 世芯-KY - 又漲停🤣🤣 可惜沒買 - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188202820",
-          "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "3661 世芯-KY - 明年還要翻倍，2 奈米2028 放量 - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188183539",
+          "title": "世芯-KY(3661) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3661/f00025",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "【即時新聞】最新！世芯-KY Q3營收創新高，CSP訂單旺帶動Q4預估季增近30% - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-32095b7c-dc15-11f1-b8fd-5261d69730f1",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "pos"
-        }
-      ]
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "score": 21,
-      "news": 21,
-      "pos": 5,
-      "neg": 6,
-      "headlines": [
-        {
-          "title": "《台北股市》三大法人09日賣超股：聯電、友達、中鋼 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6354938001&PU=1002",
-          "source": "富聯網",
-          "date": "11-09",
-          "tone": "neg"
-        },
-        {
-          "title": "《台北股市》外資09日賣超股：聯電、友達、中鋼 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6354934001&PU=1002",
-          "source": "富聯網",
-          "date": "11-09",
-          "tone": "neg"
-        },
-        {
-          "title": "【即時新聞】最新外資大舉提款台股，單日賣超聯電高達47,956張居冠！ - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-8dbf2d4f-dc57-11f1-82d7-c5f1a7cc32f0",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "neg"
-        },
-        {
-          "title": "聯電(2303) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/2303/f00025",
+          "title": "世芯-KY(3661) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3661/f00025",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "TWA00 加權指數- 11/9 國安基金進場了？八大官股買超前10名出爐》聯電居冠- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188173018",
+          "title": "世芯-KY(3661) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3661/f00025",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "熱門股／世芯-KY再拿美系AI大單、明年營收拚翻倍！法說後連拉2根漲停| 產經 - 非凡新聞台",
+          "url": "http://news.ustv.com.tw/newsdetail/20261110A001019",
+          "source": "非凡新聞台",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "Q4出貨動能、毛利率看穩！聯電遭三大法人狠砍52億淪賣超王中國鋼市供給恐縮使「這檔」有望迎轉單潮利多仍難逃 - FTNN 新聞網",
-          "url": "https://www.ftnn.com.tw/news/594309",
-          "source": "FTNN 新聞網",
-          "date": "11-09",
+          "title": "三大法人買賣超 – 外資買超(1802)台玻、(3661)世芯-KY，投信買超(2330)台積電、(2454)聯發科，法人合計賣超148.23億元 - 永豐金證券",
+          "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-1802-%E5%8F%B0%E7%8E%BB--3661-%E4%B8%96%E8%8A%AF-KY-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--2454-%E8%81%AF%E7%99%BC%E7%A7%91-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85148-23%E5%84%84%E5%85%83--1110--6af2d47586f8fd25bf5175d8",
+          "source": "永豐金證券",
+          "date": "11-10",
           "tone": "neu"
         }
       ]
@@ -371,103 +319,103 @@
     {
       "code": "2345",
       "name": "智邦",
-      "score": 21,
-      "news": 13,
-      "pos": 11,
+      "score": 19,
+      "news": 14,
+      "pos": 10,
       "neg": 0,
       "headlines": [
         {
-          "title": "【即時新聞】最新智邦10月營收446.62億元創歷史新高，年增91.2%表現亮眼 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-5c4e78b4-dc8b-11f1-bb3b-201c603e36be",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
+          "title": "熱門股營收創新高 智邦連續漲停 - 聚財網",
+          "url": "https://news.wearn.com/c2143536.html",
+          "source": "聚財網",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "【即時新聞】最新智邦10月營收446.62億元創歷史新高，年增91.2％表現亮眼 - CMoney",
-          "url": "https://www.cmoney.tw/notes/note-detail.aspx?nid=1290029",
+          "title": "熱門股─營收創新高 智邦連續漲停 - 自由財經",
+          "url": "https://ec.ltn.com.tw/article/paper/1778092",
+          "source": "自由財經",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "智邦(2345) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/2345/f00025",
           "source": "CMoney",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "熱門股－智邦 訂單有撐強勢漲停 - 中時新聞網",
-          "url": "https://www.chinatimes.com/newspapers/20261110000342-260206",
-          "source": "中時新聞網",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "智邦訂單有撐強勢漲停- 日報 - 工商時報",
-          "url": "https://www.ctee.com.tw/news/20261110700230-439901",
-          "source": "工商時報",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "智邦上月業績月增10% 啓碁+4% - UDN",
-          "url": "https://udn.com/news/story/7252/9867573",
-          "source": "UDN",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "【即時新聞】智邦10月營收446億創歷史新高，今日股價強勢攻上漲停1405元 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-7fb33c09-dc14-11f1-aed3-10ef3a39b8fc",
+          "title": "TWA00 加權指數- 智邦(2345)受惠AI 加速卡、高階交換器雙引擎驅動成長- 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188218812",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "熱門股營收創新高 智邦連續漲停 - 聚財網",
+          "url": "https://news.wearn.com/c2143536.html",
+          "source": "聚財網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "智邦(2345)受惠 AI 加速卡、高階交換器雙引擎驅動成長-不敗教主陳重銘 - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/bubuypope-0f9d122e-dcb7-11f1-9781-82dcc6dd24eb",
           "source": "CMoney投資網誌",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "pos"
         }
       ]
     },
     {
-      "code": "2382",
-      "name": "廣達",
-      "score": 20,
-      "news": 22,
-      "pos": 9,
+      "code": "3711",
+      "name": "日月光投控",
+      "score": 18,
+      "news": 26,
+      "pos": 12,
       "neg": 0,
       "headlines": [
         {
-          "title": "廣達10月營收月增8.6% 同期最佳 - UDN",
-          "url": "https://udn.com/news/story/7252/9867812",
+          "title": "碳交易商機與挑戰論壇／日月光投控集團行政長汪渡村：減碳誘因盼能持續 - UDN",
+          "url": "https://udn.com/news/story/7239/9870400",
           "source": "UDN",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "【即時新聞】最新！廣達10月營收突破3532億元大關，年增翻倍創下歷史同期新高 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-f3ce6754-dc46-11f1-ad68-1c59b59f8639",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "pos"
+          "title": "碳交易商機與挑戰論壇／日月光投控集團行政長汪渡村：減碳誘因盼能持續 - udn",
+          "url": "https://udn.com/news/story/7239/9870400",
+          "source": "udn",
+          "date": "11-10",
+          "tone": "neu"
         },
         {
-          "title": "廣達營收／10月3,532.5億元、年增翻倍 創歷史同期新高 - 經濟日報",
-          "url": "https://money.udn.com/money/story/5710/9867536",
+          "title": "碳交易商機與挑戰論壇／日月光投控集團行政長汪渡村：減碳誘因盼能持續 - 經濟日報",
+          "url": "https://money.udn.com/money/story/5648/9870400",
           "source": "經濟日報",
-          "date": "11-09",
-          "tone": "pos"
+          "date": "11-10",
+          "tone": "neu"
         },
         {
-          "title": "廣達營收／10月3,532.5億元、年增翻倍創歷史同期新高| 個股情報| 股市 - UDN",
-          "url": "https://udn.com/news/story/7252/9867536",
+          "title": "碳交易商機與挑戰論壇／日月光投控集團行政長汪渡村：減碳誘因盼能持續 - UDN",
+          "url": "https://udn.com/news/story/7239/9870400",
           "source": "UDN",
-          "date": "11-09",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "3711 日月光投控- 日月光10月營收886億元、改寫單月新高明年成長有望續強- 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188291056",
+          "source": "CMoney",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "廣達10月營收年增翻倍！前10月突破3.3兆元 緯創緊追在後 - Yahoo新聞",
-          "url": "https://tw.news.yahoo.com/%E5%BB%A3%E9%81%9410%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E%E7%BF%BB%E5%80%8D-%E5%89%8D10%E6%9C%88%E7%AA%81%E7%A0%B43-3%E5%85%86%E5%85%83-%E7%B7%AF%E5%89%B5%E7%B7%8A%E8%BF%BD%E5%9C%A8%E5%BE%8C-093343676.html",
-          "source": "Yahoo新聞",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "廣達10月營收年增翻倍！前10月突破3.3兆元緯創緊追在後| 財經 - Newtalk新聞",
-          "url": "https://newtalk.tw/news/view/2026-11-09/1070171",
-          "source": "Newtalk新聞",
-          "date": "11-09",
+          "title": "連4個月刷新高！日月光投控10月營收886.15億元前10月已超去年全年| 產經 - 非凡新聞台",
+          "url": "https://news.ustv.com.tw/newsdetail/20261110A001024",
+          "source": "非凡新聞台",
+          "date": "11-10",
           "tone": "pos"
         }
       ]
@@ -475,259 +423,571 @@
     {
       "code": "3443",
       "name": "創意",
-      "score": 19,
-      "news": 9,
-      "pos": 1,
+      "score": 16,
+      "news": 8,
+      "pos": 6,
       "neg": 0,
       "headlines": [
         {
-          "title": "千金股強彈 創意、世芯扮先鋒 - 中時新聞網",
-          "url": "https://www.chinatimes.com/newspapers/20261110000389-260206",
-          "source": "中時新聞網",
-          "date": "11-09",
+          "title": "創意、世芯、晶心科10月營收大成長 聯發科成長放緩 | 信傳媒 - LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/GgNPzL5",
+          "source": "LINE TODAY",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "創意、世芯、晶心科10月營收大成長 聯發科成長放緩 | 信傳媒 - LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/GgNPzL5",
+          "source": "LINE TODAY",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "創意、世芯、晶心科10月營收大成長 聯發科成長放緩 | 信傳媒 - LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/GgNPzL5",
+          "source": "LINE TODAY",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "Google TPU再出招！聯發科、創意誰更賺？官股看這檔明年EPS最高225元 - 上市櫃 - 旺得富理財網",
+          "url": "https://wantrich.chinatimes.com/news/20261111900005-420101",
+          "source": "旺得富理財網",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "千金股強彈創意、世芯扮先鋒- 日報 - 工商時報",
-          "url": "https://www.ctee.com.tw/news/20261110700277-439901",
-          "source": "工商時報",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "三大法人買賣超 – 外資買超(1802)台玻、(1815)富喬，投信買超(2330)台積電、(3443)創意，法人合計賣超945.26億元 - 永豐金證券",
-          "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-1802-%E5%8F%B0%E7%8E%BB--1815-%E5%AF%8C%E5%96%AC-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--3443-%E5%89%B5%E6%84%8F-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85945-26%E5%84%84%E5%85%83--1109--6af185d5c13651258fe24a06",
+          "title": "Factset 最新調查：創意(3443-TW)EPS預估上修至60.42元，預估目標價為9000元｜新聞快訊｜豐雲學堂 - 永豐金證券",
+          "url": "https://www.sinotrade.com.tw/richclub/news/6af3ef4b71992d57457548c4",
           "source": "永豐金證券",
-          "date": "11-09",
-          "tone": "neu"
+          "date": "11-10",
+          "tone": "pos"
         },
         {
-          "title": "三大法人買賣超 – 外資買超(1802)台玻、(1815)富喬，投信買超(2330)台積電、(3443)創意，法人合計賣超945.26億元 - 永豐金證券",
-          "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-1802-%E5%8F%B0%E7%8E%BB--1815-%E5%AF%8C%E5%96%AC-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--3443-%E5%89%B5%E6%84%8F-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85945-26%E5%84%84%E5%85%83--1109--6af185d5c13651258fe24a06",
+          "title": "Google 一年推四款TPU，8tx、8i Max 擴大 AI 版圖，台積電、欣興、創意受惠股一次看｜股市話題｜豐雲學堂2026 年 11 月 - 永豐金證券",
+          "url": "https://www.sinotrade.com.tw/richclub/hotstock/Google-%E4%B8%80%E5%B9%B4%E6%8E%A8%E5%9B%9B%E6%AC%BE-TPU-8tx-8i-Max-%E6%93%B4%E5%A4%A7-AI-%E7%89%88%E5%9C%96-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%AC%A3%E8%88%88-%E5%89%B5%E6%84%8F%E5%8F%97%E6%83%A0%E8%82%A1%E4%B8%80%E6%AC%A1%E7%9C%8B-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-6af2ae5ca839be2615a77a40",
           "source": "永豐金證券",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "三大法人買賣超 – 外資買超(1802)台玻、(1815)富喬，投信買超(2330)台積電、(3443)創意，法人合計賣超945.26億元 - 永豐金證券",
-          "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-1802-%E5%8F%B0%E7%8E%BB--1815-%E5%AF%8C%E5%96%AC-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--3443-%E5%89%B5%E6%84%8F-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85945-26%E5%84%84%E5%85%83--1109--6af185d5c13651258fe24a06",
-          "source": "永豐金證券",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "三大法人買賣超 – 外資買超(1802)台玻、(1815)富喬，投信買超(2330)台積電、(3443)創意，法人合計賣超945.26億元 - 永豐金證券",
-          "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-1802-%E5%8F%B0%E7%8E%BB--1815-%E5%AF%8C%E5%96%AC-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--3443-%E5%89%B5%E6%84%8F-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85945-26%E5%84%84%E5%85%83--1109--6af185d5c13651258fe24a06",
-          "source": "永豐金證券",
-          "date": "11-09",
-          "tone": "neu"
-        }
-      ]
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "score": 15,
-      "news": 15,
-      "pos": 11,
-      "neg": 0,
-      "headlines": [
-        {
-          "title": "《台北股市》投信09日買超股：緯創、中信金、台新新光金 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6354935001&PU=1002",
-          "source": "富聯網",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "pos"
-        },
-        {
-          "title": "緯創(3231) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/3231/f00025",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "緯創(3231) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/3231/f00025",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "廣達10月營收年增翻倍！前10月突破3.3兆元緯創緊追在後| 財經 - Newtalk新聞",
-          "url": "https://newtalk.tw/news/view/2026-11-09/1070171",
-          "source": "Newtalk新聞",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "廣達10月營收年增翻倍！前10月突破3.3兆元 緯創緊追在後 - Yahoo新聞",
-          "url": "https://tw.news.yahoo.com/%E5%BB%A3%E9%81%9410%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E%E7%BF%BB%E5%80%8D-%E5%89%8D10%E6%9C%88%E7%AA%81%E7%A0%B43-3%E5%85%86%E5%85%83-%E7%B7%AF%E5%89%B5%E7%B7%8A%E8%BF%BD%E5%9C%A8%E5%BE%8C-093343676.html",
-          "source": "Yahoo新聞",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "個股：AI伺服器大廠，華碩10月業績再破千億創高，緯創、廣達再創同期新高 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2441572002&PU=0009",
-          "source": "富聯網",
-          "date": "11-09",
-          "tone": "pos"
-        }
-      ]
-    },
-    {
-      "code": "2357",
-      "name": "華碩",
-      "score": 15,
-      "news": 17,
-      "pos": 13,
-      "neg": 0,
-      "headlines": [
-        {
-          "title": "10月營收速報》國巨*營收創新高 年增55%／華碩營收逾千億元創新高 年增62% - 自由時報",
-          "url": "https://stock.ltn.com.tw/article/1jv0fpfexpry",
-          "source": "自由時報",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "華碩10月營收再度超越千億元 - UDN",
-          "url": "https://udn.com/news/story/7240/9867776?from=udn-catebreaknews_ch2",
-          "source": "UDN",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "華碩10月營收再度超越千億元 - 經濟日報",
-          "url": "https://money.udn.com/money/story/5612/9867776",
-          "source": "經濟日報",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "2357 華碩 - 融資減少100張，融券增加1張［真夠猛］，借券賣出增加35張 - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188164412",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "【即時新聞】華碩10月營收突破千億大關，AI伺服器出貨強勁帶動年增62.3%創歷史新高 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-a9e58e01-dc2e-11f1-b883-20e23521ae45",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "華碩集團和品牌10月營收皆衝破千億元 雙雙創下單月歷史新高 - 聚財網",
-          "url": "https://news.wearn.com/c2142240.html",
-          "source": "聚財網",
-          "date": "11-09",
-          "tone": "pos"
-        }
-      ]
-    },
-    {
-      "code": "1301",
-      "name": "台塑",
-      "score": 15,
-      "news": 17,
-      "pos": 12,
-      "neg": 1,
-      "headlines": [
-        {
-          "title": "台塑(1301) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/1301/f00025",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "台塑(1301) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/1301/f00025",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "國安基金老班底發威！南亞領軍台塑三寶漲停 集團股全面噴發 - 聚財網",
-          "url": "https://news.wearn.com/c2142176.html",
-          "source": "聚財網",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "國安基金老班底發威！南亞領軍台塑三寶漲停 集團股全面噴發 - 聚財網",
-          "url": "https://news.wearn.com/c2142176.html",
-          "source": "聚財網",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "【即時新聞】台塑強勢亮燈漲停收在68.9元，今日成功收復季線大關！ - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-a6168347-dc1c-11f1-a8b8-7c6e54f7d421",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "1301台塑｜帶上影線消化高檔賣壓的換手強攻格局 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188250613",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neg"
         }
       ]
     },
     {
       "code": "2317",
       "name": "鴻海",
-      "score": 14,
-      "news": 13,
-      "pos": 3,
+      "score": 11,
+      "news": 15,
+      "pos": 5,
       "neg": 0,
       "headlines": [
         {
-          "title": "個股：鴻海(2317)申請延長115年度海外第一次無擔保轉換公司債募集期間三個月 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2441755002&PU=0010",
-          "source": "富聯網",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "2317 鴻海 - 蘋果秀機器人大腦人形產品出現重大突破鴻準受惠將拿下大單- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188179866",
+          "title": "2317 鴻海 - 【即時新聞】今日最新！鴻海10月營收突破1.3兆創新高，年增逾45%展現動能- 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188317959",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "【即時新聞】最新宣布！鴻海成為國安基金護盤核心標的，歷次進場皆獲逾十億資金重押 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-ba9ec28f-dc57-11f1-9189-3936c04f81d3",
+          "title": "【即時新聞】今日最新！鴻海10月營收突破1.3兆創新高，年增逾45%展現動能 - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-82e602a3-dd55-11f1-a8c6-92adebdbdeba",
           "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "neu"
+          "date": "11-10",
+          "tone": "pos"
         },
         {
-          "title": "2317 鴻海 - 09 -Nov.-2026 當日個股 – 三大法人合計買... - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188168863",
+          "title": "【即時新聞】最新！鴻海10月營收衝破1.3兆創歷史新高，AI動能強勁！ - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-52801821-dd55-11f1-a9a3-bc7c9c67a028",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "【即時新聞】鴻海10月營收飆破1.3兆元創歷史新高，伺服器出貨帶動年增逾45%！ - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-1f44d600-dd55-11f1-932c-a146dd7104bf",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "2317 鴻海 - 還敢嗆?那小鵝再打200張空單! - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188342148",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "2317 鴻海 - 原來第四季放量出貨是真的，黃仁勳的量真的好大- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188149869",
+          "title": "2317 鴻海 - 美联储理事沃勒：将支持下月加息25个基点必要时50个基点- 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188267136",
           "source": "CMoney",
-          "date": "11-09",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "score": 11,
+      "news": 14,
+      "pos": 8,
+      "neg": 1,
+      "headlines": [
+        {
+          "title": "2303 聯電 - 關關難過！關關過！大家晚安！ - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188314724",
+          "source": "CMoney",
+          "date": "11-10",
           "tone": "neu"
         },
         {
-          "title": "AI伺服器齊揚！投信進貨「這2檔」1.2萬張 連買鴻海10天進場33.31億元 - FTNN 新聞網",
-          "url": "https://www.ftnn.com.tw/news/594270",
+          "title": "愛普 IPD 放量、擴產迎需求 聯電合作產品已有客戶導入 - UDN",
+          "url": "https://udn.com/news/story/7240/9869598",
+          "source": "UDN",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "愛普IPD放量、擴產迎需求 聯電合作產品已有客戶導入 - UDN",
+          "url": "https://udn.com/news/story/7240/9869598",
+          "source": "UDN",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "愛普IPD放量、擴產迎需求 聯電合作產品已有客戶導入 - udn",
+          "url": "https://udn.com/news/story/7240/9869598",
+          "source": "udn",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "個股：聯電(2303)11/18受邀參與法人說明會 - 富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2442657002&PU=1002",
+          "source": "富聯網",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "個股：聯電(2303)11/16受邀參與法人說明會 - 富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2442642002&PU=0009",
+          "source": "富聯網",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "00878",
+      "name": "國泰永續高股息",
+      "score": 10,
+      "news": 19,
+      "pos": 8,
+      "neg": 0,
+      "headlines": [
+        {
+          "title": "定期定額熱門榜1表看》散戶的錢跑去哪？0056逆襲00878奪回ETF人氣亞軍00918暴增23.35％榮登成長王…個股黑馬竟是「它」 - 基金 - 旺得富理財網",
+          "url": "https://wantrich.chinatimes.com/news/20261111900009-420401",
+          "source": "旺得富理財網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "112檔ETF逆勢受益人數大增 國泰00878奪冠11／17日除息 - Yahoo新聞",
+          "url": "https://tw.news.yahoo.com/112%E6%AA%94etf%E9%80%86%E5%8B%A2%E5%8F%97%E7%9B%8A%E4%BA%BA%E6%95%B8%E5%A4%A7%E5%A2%9E-%E5%9C%8B%E6%B3%B000878%E5%A5%AA%E5%86%A011-17%E6%97%A5%E9%99%A4%E6%81%AF-130445949.html",
+          "source": "Yahoo新聞",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "112檔ETF逆勢受益人數大增　國泰00878奪冠11／17日除息 | 財經 | CTWANT - CTWANT",
+          "url": "https://www.ctwant.com/article/506186/",
+          "source": "CTWANT",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "00878今年績效竟贏台積電！配息創新高，拆開帳本發現9成是價差？ - 商周財富網",
+          "url": "https://wealth.businessweekly.com.tw/GArticle.aspx?id=ARTL003020353",
+          "source": "商周財富網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "ETF持有意願降低...股民被台股上週狂瀉5500點嚇到00878反吸3萬人搶進：配息出爐再創新高-Money錢 - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/money-54c74960-dcef-11f1-9185-acd2a42c3e40",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "00878年化配息15％能撐多久？他存股52張、攤開淨值組成驚覺不對勁...台股若反轉，每月現金流恐差1.4萬元 - 今周刊",
+          "url": "https://www.businesstoday.com.tw/article/category/183013/post/202611100028/",
+          "source": "今周刊",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "0056",
+      "name": "元大高股息",
+      "score": 9,
+      "news": 17,
+      "pos": 7,
+      "neg": 1,
+      "headlines": [
+        {
+          "title": "定期定額熱門榜1表看》散戶的錢跑去哪？0056逆襲00878奪回ETF人氣亞軍00918暴增23.35％榮登成長王…個股黑馬竟是「它」 - 基金 - 旺得富理財網",
+          "url": "https://wantrich.chinatimes.com/news/20261111900009-420401",
+          "source": "旺得富理財網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "0056股民準備領錢！配息1.72元創新高 明11/11入帳 - 東森新聞",
+          "url": "https://news.ebc.net.tw/news/business/580055",
+          "source": "東森新聞",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "0050、0056定期定額人數雙創高！「第四法人」逆勢加碼 - 壹蘋新聞網",
+          "url": "https://news.nextapple.com/finance/20261110/53EF5A299033D6ED0A945692A8996DF9",
+          "source": "壹蘋新聞網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "0056 元大高股息- 115年10月定期定額交易戶數統計排行月報表- 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188279324",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "0056 元大高股息- 【有籌必報、大盤技籌透視】 - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188252784",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "0056 元大高股息- 跌的時候沒有錢，有錢的時候都在漲😅 - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188372800",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
+      "score": 9,
+      "news": 16,
+      "pos": 0,
+      "neg": 0,
+      "headlines": [
+        {
+          "title": "營收：和碩(4938)10月營收1880億7542萬元，月增率-12.42%，年增率59.62% - 富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2443042002&PU=1002",
+          "source": "富聯網",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "【即時新聞】和碩最新公布10月營收月減逾12%，iPhone新機影響備受市場矚目！ - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-68b1dc45-dd58-11f1-8340-b0fd30c4d833",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "和碩10月營收月減12% - 經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9870102",
+          "source": "經濟日報",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "和碩10月營收月減12% - 經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9870102",
+          "source": "經濟日報",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "4938 和碩- 打入NVIDIA 伺服器供應鏈，為什麼還看空和碩？ - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188313626",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "和碩(4938) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/4938/f00025",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "score": 8,
+      "news": 14,
+      "pos": 2,
+      "neg": 0,
+      "headlines": [
+        {
+          "title": "廣達(2382) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/2382/f00025",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "2382 廣達- 黃仁勳坦承婚外情梁次震曝「傳很久了」霸氣喊：他絕不背叛台美- 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188298597",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "10月營收暴增103%！「電子五哥」廣達AI伺服器出貨穩健發威明迎法說會、股價最高重返300元大關 - FTNN 新聞網",
+          "url": "https://www.ftnn.com.tw/news/594560",
           "source": "FTNN 新聞網",
-          "date": "11-09",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "美國CPI、CoreWeave財報本週登場！廣達、京鼎等AI概念股怎麼看｜美股觀察｜豐雲學堂2026 年 11 月 - 永豐金證券",
+          "url": "https://www.sinotrade.com.tw/richclub/hotstock/%E7%BE%8E%E5%9C%8BCPI-CoreWeave%E8%B2%A1%E5%A0%B1%E6%9C%AC%E9%80%B1%E7%99%BB%E5%A0%B4-%E5%BB%A3%E9%81%94-%E4%BA%AC%E9%BC%8E%E7%AD%89AI%E6%A6%82%E5%BF%B5%E8%82%A1%E6%80%8E%E9%BA%BC%E7%9C%8B-%E7%BE%8E%E8%82%A1%E8%A7%80%E5%AF%9F-6af1368e53ac4f25b8b9a4d9",
+          "source": "永豐金證券",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "第四屆李國鼎獎揭曉 廣達董事長林百里、金仁寶總裁許勝雄獲殊榮 - 鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6656323",
+          "source": "鉅亨網",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "廣達梁次震：AI需求並未放緩 美國AI投資方向沒有改變 - 鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6656318",
+          "source": "鉅亨網",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "score": 7,
+      "news": 8,
+      "pos": 4,
+      "neg": 0,
+      "headlines": [
+        {
+          "title": "00981A單日調整8檔持股，台玻大增1200張會延續嗎？-孔明投資長 - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/heyurui-79f64ba2-dd06-11f1-807d-d81f9e43eba9",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "11/10 00981A(主動統一台股增長) 持股異動｜新增 1 檔、刪除 1 檔-ETF股長 - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/etfchief-b75f5daa-dcfb-11f1-a9fa-9e91a2a34aa8",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "【00981A】11/10 操作日報｜單日狂飆5%，經理人重手加碼網通與AI！ - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/cmoney-b78fcbd3-dcf4-11f1-8bb5-93f63021e98c",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "[00981A 操作日報] 單日狂飆5%，經理人重手加碼網通與AI！ - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188280815",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "2026/11/10 00981A今日操作明細 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188274550",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "00410A績效16.36％居主動式ETF之首！和00981A、00991A持股差在哪？關鍵竟在這兩族群- 理財 - 工商時報",
+          "url": "https://www.ctee.com.tw/news/20261110701369-430403",
+          "source": "工商時報",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "score": 7,
+      "news": 11,
+      "pos": 0,
+      "neg": 0,
+      "headlines": [
+        {
+          "title": "2603 長榮 - 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
+          "url": "http://www.cmoney.tw/forum/article/188314944",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "2603 長榮 - 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188314919",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "2603 長榮 - 🔥各位表哥姐被襲擊啦🚀 今日兩台油輪爆炸💥 - 股市爆料同學會 - CMoney",
+          "url": "http://www.cmoney.tw/forum/article/188311192",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "長榮(2603) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/2603/f00025",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "2603 長榮 - 打頭陣的陽明繳出異常亮麗的財報，第三季單季賺贏上半年👍 - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188268394",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "2603 長榮 - 看到陽明財報真是眼睛為之一亮- 股市爆料同學會 - CMoney",
+          "url": "http://www.cmoney.tw/forum/article/188259927",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        }
+      ]
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "score": 6,
+      "news": 10,
+      "pos": 5,
+      "neg": 0,
+      "headlines": [
+        {
+          "title": "《熱門族群》電信獲利王又換人！台灣大10月反超中華電EPS雙冠到手- 上市櫃 - 旺得富理財網",
+          "url": "https://wantrich.chinatimes.com/news/20261111900024-420101",
+          "source": "旺得富理財網",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "營收：中華電(2412)10月營收237億4773萬元，月增率-2.66%，年增率13.45% - 富聯網",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2442833002&PU=1002",
+          "source": "富聯網",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "【即時新聞】最新公告！中華電10月營收創同期新高，前十月EPS達4.71元超越財測高標 - CMoney投資網誌",
+          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-3ca716c3-dcff-11f1-afa4-5134fd5e7af7",
+          "source": "CMoney投資網誌",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "中華電信10月營收、獲利創同期新高 單月 EPS 0.46元 - 經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9869907",
+          "source": "經濟日報",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "中華電信10月營收、獲利創同期新高 單月EPS 0.46元 - UDN",
+          "url": "https://udn.com/news/story/7252/9869907",
+          "source": "UDN",
+          "date": "11-10",
+          "tone": "pos"
+        },
+        {
+          "title": "iPhone新機熱銷、ICT強勁成長中華電信10月營收創同期新高- 產業 - 工商時報",
+          "url": "https://www.ctee.com.tw/news/20261110701696-430502",
+          "source": "工商時報",
+          "date": "11-10",
+          "tone": "pos"
+        }
+      ]
+    },
+    {
+      "code": "3034",
+      "name": "聯詠",
+      "score": 6,
+      "news": 11,
+      "pos": 0,
+      "neg": 2,
+      "headlines": [
+        {
+          "title": "聯詠(3034) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3034/f00025",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "聯詠(3034) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3034/f00025",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "聯詠(3034) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3034/f00025",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "多家外資調降評等！聯詠、世界等遭鎖定這檔上季毛利率遜預期、目標價腰斬- 日報 - 工商時報",
+          "url": "https://www.ctee.com.tw/news/20261111700229-439901",
+          "source": "工商時報",
+          "date": "11-10",
+          "tone": "neg"
+        },
+        {
+          "title": "聯詠(3034) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3034/f00025",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "聯詠(3034) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://www.cmoney.tw/finance/3034/f00025",
+          "source": "CMoney",
+          "date": "11-10",
           "tone": "neu"
         }
       ]
@@ -735,311 +995,37 @@
     {
       "code": "3008",
       "name": "大立光",
-      "score": 13,
-      "news": 12,
-      "pos": 11,
+      "score": 6,
+      "news": 4,
+      "pos": 2,
       "neg": 0,
       "headlines": [
         {
-          "title": "矽光子滿江紅！「這檔」前三季毛利率衝59%領聯亞、穩懋、大立光等13檔漲停 日月光一度亮燈 - Yahoo股市",
-          "url": "https://tw.stock.yahoo.com/news/%E7%9F%BD%E5%85%89%E5%AD%90%E6%BB%BF%E6%B1%9F%E7%B4%85-%E9%80%99%E6%AA%94-%E5%89%8D%E4%B8%89%E5%AD%A3%E6%AF%9B%E5%88%A9%E7%8E%87%E8%A1%9D59-%E9%A0%98%E8%81%AF%E4%BA%9E-%E7%A9%A9%E6%87%8B-121500195.html",
+          "title": "3008 大立光 - 短短沒幾天：從賺7位數‘’變成負的4位數😂😂😂 - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188248217",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "3008 大立光 - 融資從10月到現在大減超過🍍千億🍍籌碼越來越安定“”上漲... - 股市爆料同學會 - CMoney",
+          "url": "https://www.cmoney.tw/forum/article/188365244",
+          "source": "CMoney",
+          "date": "11-10",
+          "tone": "neu"
+        },
+        {
+          "title": "光電股多檔飆漲停！玉晶光亮燈大立光漲逾7% 分析師提醒別追高 - Yahoo股市",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%89%E9%9B%BB%E8%82%A1%E5%A4%9A%E6%AA%94%E9%A3%86%E6%BC%B2%E5%81%9C%EF%BC%81%E7%8E%89%E6%99%B6%E5%85%89%E4%BA%AE%E7%87%88%E5%A4%A7%E7%AB%8B%E5%85%89%E6%BC%B2%E9%80%BE7-%E5%88%86%E6%9E%90%E5%B8%AB%E6%8F%90%E9%86%92%E5%88%A5%E8%BF%BD%E9%AB%98-015742233.html",
           "source": "Yahoo股市",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "pos"
         },
         {
-          "title": "大立光（3008）融資餘額大減－熱門話題｜股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/stock/3008?trending=2",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "光電股強勢回神！共14檔個股亮紅燈「群創、大立光入列」 友達爆量漲逾6%、GIS卻仍跌近半根 - FTNN 新聞網",
-          "url": "https://www.ftnn.com.tw/news/594240",
-          "source": "FTNN 新聞網",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "光電股強勢回神！共14檔個股亮紅燈「群創、大立光入列」 友達爆量漲逾6%、GIS卻仍跌近半根 - Yahoo股市",
-          "url": "https://tw.stock.yahoo.com/news/%E5%85%89%E9%9B%BB%E8%82%A1%E5%BC%B7%E5%8B%A2%E5%9B%9E%E7%A5%9E-%E5%85%B114%E6%AA%94%E5%80%8B%E8%82%A1%E4%BA%AE%E7%B4%85%E7%87%88-%E7%BE%A4%E5%89%B5-%E5%A4%A7%E7%AB%8B%E5%85%89%E5%85%A5%E5%88%97-%E5%8F%8B%E9%81%94%E7%88%86%E9%87%8F%E6%BC%B2%E9%80%BE6-084000229.html",
+          "title": "光電股多檔飆漲停！玉晶光亮燈大立光漲逾7% 分析師提醒別追高 - Yahoo股市",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%89%E9%9B%BB%E8%82%A1%E5%A4%9A%E6%AA%94%E9%A3%86%E6%BC%B2%E5%81%9C%EF%BC%81%E7%8E%89%E6%99%B6%E5%85%89%E4%BA%AE%E7%87%88%E5%A4%A7%E7%AB%8B%E5%85%89%E6%BC%B2%E9%80%BE7-%E5%88%86%E6%9E%90%E5%B8%AB%E6%8F%90%E9%86%92%E5%88%A5%E8%BF%BD%E9%AB%98-015742233.html",
           "source": "Yahoo股市",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "國安基金、限空令雙箭齊發！38檔千金股全數收紅 大立光等15檔亮燈漲停 - Yahoo股市",
-          "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E3%80%81%E9%99%90%E7%A9%BA%E4%BB%A4%E9%9B%99%E7%AE%AD%E9%BD%8A%E7%99%BC%EF%BC%8138%E6%AA%94%E5%8D%83%E9%87%91%E8%82%A1%E5%85%A8%E6%95%B8%E6%94%B6%E7%B4%85-%E5%A4%A7%E7%AB%8B%E5%85%89%E7%AD%8915%E6%AA%94%E4%BA%AE%E7%87%88%E6%BC%B2%E5%81%9C-054204248.html",
-          "source": "Yahoo股市",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "光學元件漲勢洶洶！「這檔」月營收重返億元、關禁閉仍飆漲停 今國光、先進光、大立光全亮燈 - Yahoo股市",
-          "url": "https://tw.stock.yahoo.com/news/%E5%85%89%E5%AD%B8%E5%85%83%E4%BB%B6%E6%BC%B2%E5%8B%A2%E6%B4%B6%E6%B4%B6-%E9%80%99%E6%AA%94-10%E6%9C%88%E7%87%9F%E6%94%B6%E9%87%8D%E8%BF%94%E5%84%84%E5%85%83-%E5%88%97%E6%B3%A8%E6%84%8F%E8%82%A1%E4%BB%8D%E9%A3%86%E6%BC%B2%E5%81%9C-%E6%BE%A4%E7%B1%B3-041000335.html",
-          "source": "Yahoo股市",
-          "date": "11-09",
-          "tone": "pos"
-        }
-      ]
-    },
-    {
-      "code": "0056",
-      "name": "元大高股息",
-      "score": 12,
-      "news": 14,
-      "pos": 3,
-      "neg": 1,
-      "headlines": [
-        {
-          "title": "0056、00878都輸了！粉專揭季配高股息ETF「抗跌之王」是它：差距很明顯 | 張大任 | 新聞 - 風傳媒",
-          "url": "https://www.storm.mg/article/11179982",
-          "source": "風傳媒",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "0056存股滿5年正報酬100%！懶錢包曝27個冷熱知識：12月最常漲、這月份最虧錢| 存股族愛ETF | 股市 - UDN",
-          "url": "https://udn.com/news/story/123006/9866581",
-          "source": "UDN",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "11/9 ETF 折溢價日報｜溢價最高0056(元大高股息) +0.86%、折價最深00940(元大台灣價值高息) -0.41%-ETF股長 - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/etfchief-f8cb196f-dc1e-11f1-9863-1a19e574efba",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、2330 台積電、00631L 元大台灣50正2、0056 元大高股息、009816 凱基台灣TOP50 (1109)｜豐雲學堂2026 年 11 月 - 永豐金證券",
-          "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/-%E9%9B%B6%E8%82%A1%E6%8E%92%E8%A1%8C%E6%A6%9C--%E7%9B%A4%E4%B8%AD%E9%9B%B6%E8%82%A1%E6%88%90%E4%BA%A4%E9%87%8FTOP-20-0050-%E5%85%83%E5%A4%A7%E5%8F%B0%E7%81%A350-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB-00631L-%E5%85%83%E5%A4%A7%E5%8F%B0%E7%81%A350%E6%AD%A32-0056-%E5%85%83%E5%A4%A7%E9%AB%98%E8%82%A1%E6%81%AF-009816-%E5%87%B1%E5%9F%BA%E5%8F%B0%E7%81%A3TOP50--1109--6af15f6bc13651258fe149af",
-          "source": "永豐金證券",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "0056 元大高股息- 【有籌必報、大盤技籌透視】 - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188117939",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "台股暴跌「第四法人」彎腰撿鑽石！0050、0056、00631L投資人創高 - 壹蘋新聞網",
-          "url": "https://news.nextapple.com/finance/20261109/BF6829A8D4D557E88DF5E3D9BCFA73C7",
-          "source": "壹蘋新聞網",
-          "date": "11-09",
-          "tone": "neg"
-        }
-      ]
-    },
-    {
-      "code": "2891",
-      "name": "中信金",
-      "score": 10,
-      "news": 10,
-      "pos": 4,
-      "neg": 1,
-      "headlines": [
-        {
-          "title": "2891 中信金- 中信投信兩檔新基金11月23日起同步募集- 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188183027",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "《台北股市》投信09日買超股：緯創、中信金、台新新光金 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6354935001&PU=1002",
-          "source": "富聯網",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "2891 中信金 - 【中信金(2891)盤後解析】外資大賣近萬張，投信力守 今... - 股市爆料同學會 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188300610",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "中信金115年度第一次無擔保普通公司債11/17交付 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188206401",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "【最新消息】台股連日大跌後，中信金、凱基金、精誠止跌訊號觀察 - CMoney",
-          "url": "https://www.cmoney.tw/forum/article/188138633",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neg"
-        },
-        {
-          "title": "個股：中信金(2891)發行115年度第一次無擔保普通公司債，總額193億元 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2441557002&PU=0009",
-          "source": "富聯網",
-          "date": "11-09",
-          "tone": "neu"
-        }
-      ]
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "score": 10,
-      "news": 11,
-      "pos": 4,
-      "neg": 0,
-      "headlines": [
-        {
-          "title": "△個股：萬海(2615)10月營收234.41億元、年增達124%，連7月正成長 - 富聯網",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2442010002&PU=R009",
-          "source": "富聯網",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "萬海(2615) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/2615/f00025",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "萬海(2615) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/2615/f00025",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "【即時新聞】萬海今日宣布10月營收高達234.41億元，年增幅達124.36%震撼市場！ - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-5010f6d1-dc37-11f1-a2c3-d37b809c85de",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "萬海(2615) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://www.cmoney.tw/finance/2615/f00025",
-          "source": "CMoney",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "近50月新高！萬海10月營收234億元 年增124% - Yahoo股市",
-          "url": "https://tw.stock.yahoo.com/news/%E8%BF%9150%E6%9C%88%E6%96%B0%E9%AB%98%EF%BC%81%E8%90%AC%E6%B5%B710%E6%9C%88%E7%87%9F%E6%94%B6234%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E124-100831852.html",
-          "source": "Yahoo股市",
-          "date": "11-09",
-          "tone": "pos"
-        }
-      ]
-    },
-    {
-      "code": "006208",
-      "name": "富邦台50",
-      "score": 9,
-      "news": 10,
-      "pos": 1,
-      "neg": 0,
-      "headlines": [
-        {
-          "title": "006208分割「一種可能」變1拆9！一張3萬值得買？阮慕驊揭10年績效贏家…能複製0050資金效應？ - 今周刊",
-          "url": "https://www.businesstoday.com.tw/article/category/183013/post/202611090018/",
-          "source": "今周刊",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "小資族看過來！006208「1拆8」必漲？ - 三立新聞網SETN.com",
-          "url": "https://inews.setn.com/news/1936092",
-          "source": "三立新聞網SETN.com",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "小資族看過來！006208「1拆8」必漲？ - 三立新聞",
-          "url": "https://inews.setn.com/news/1936092",
-          "source": "三立新聞",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "006208盤中強彈7%！上週抄底秒賺2.5萬 年底拚1拆8 - TVBS新聞網",
-          "url": "https://news.tvbs.com.tw/money/4047825",
-          "source": "TVBS新聞網",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "006208盤中強彈7%！上週抄底秒賺2.5萬 年底拚1拆8 - TVBS",
-          "url": "https://tech.tvbs.com.tw/money/4047825",
-          "source": "TVBS",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "【即時新聞】富邦台50(006208)大漲7%！擬1拆8變30元，散戶還能追嗎？ - CMoney投資網誌",
-          "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-5a04f186-dbeb-11f1-8be3-edb57e383a33",
-          "source": "CMoney投資網誌",
-          "date": "11-09",
-          "tone": "pos"
-        }
-      ]
-    },
-    {
-      "code": "00878",
-      "name": "國泰永續高股息",
-      "score": 7,
-      "news": 7,
-      "pos": 4,
-      "neg": 0,
-      "headlines": [
-        {
-          "title": "0056、00878都輸了！粉專揭季配高股息ETF「抗跌之王」是它：差距很明顯 | 張大任 | 新聞 - 風傳媒",
-          "url": "https://www.storm.mg/article/11179982",
-          "source": "風傳媒",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "193萬投資人笑了！台股狂飆3,186點、ETF 00878及00881配息同飆新高 - 經濟日報",
-          "url": "https://money.udn.com/money/story/5618/9663389",
-          "source": "經濟日報",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "00878配息1.25元新高！9成全靠資本利得專家：換股方式改變留贏家也留下輸家| 存股族愛ETF | 股市 - UDN",
-          "url": "https://udn.com/news/story/123006/9866090",
-          "source": "UDN",
-          "date": "11-09",
-          "tone": "pos"
-        },
-        {
-          "title": "00878 豐收年：沒有台積電，績效超車台積電？說好高股息，九成贏在價差- 基金 - 旺得富理財網",
-          "url": "https://wantrich.chinatimes.com/news/20261109900123-420401",
-          "source": "旺得富理財網",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "0056、00878、00919...10檔高股息跌出CP值？00406A殖利率近18％、00929跌到年線...一表看現在存股哪檔最划算 - 今周刊",
-          "url": "https://www.businesstoday.com.tw/article/category/183013/post/202611090005/",
-          "source": "今周刊",
-          "date": "11-09",
-          "tone": "neu"
-        },
-        {
-          "title": "00878配息1.25元新高！9成全靠資本利得專家：換股方式改變留贏家也留下輸家| 存股族愛ETF | 股市 - UDN",
-          "url": "https://udn.com/news/story/123006/9866090",
-          "source": "UDN",
-          "date": "11-09",
+          "date": "11-10",
           "tone": "pos"
         }
       ]
